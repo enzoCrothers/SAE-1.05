@@ -658,7 +658,332 @@ main section.explorer-le-site article:hover {
 /* =====================================================================
    4. DÉTAIL D'UNE SAISON (saison/saisonUn.html)
    ===================================================================== */
+main.saison div.entete-saison {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: solid 2px #6B0000;
+    padding-bottom: 0.5em;
+    margin-bottom: 1.5em;
+}
 
+main.saison div.entete-saison a {
+    color: black;
+    font-size: 14px;
+}
+
+main.saison div.entete-saison h1 {
+    border-width: 0;
+    padding-bottom: 0;
+}
+
+main.saison section {
+    margin-top: 2.5em;
+}
+
+main.saison section h1 {
+    margin: 0 0 24px 0;
+}
+
+main.saison .btn-rouge {
+    display: inline-block;
+    background-color: #6B0000;
+    color: #dddbff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 10px 18px;
+    border: solid 2px #dddbff;
+    transition: all 0.3s ease;
+}
+
+main.saison .btn-rouge:hover {
+    background-color: #dddbff;
+    color: #6B0000;
+    border-color: #6B0000;
+}
+
+main.saison section.description {
+    display: flex;
+    align-items: flex-start;
+}
+
+main.saison article.col-gauche {
+    width: 260px;
+    flex-shrink: 0;
+    margin-right: 1.5em;
+}
+
+main.saison article.col-gauche img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: solid 2px #113f83;
+    margin-bottom: 1em;
+}
+
+main.saison div.tableau {
+    border: solid 2px #113f83;
+    padding: 0.75em 0.9em;
+}
+
+main.saison div.tableau table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+main.saison div.tableau th {
+    text-align: left;
+    font-weight: normal;
+    padding: 4px 0;
+}
+
+main.saison div.tableau td {
+    text-align: right;
+    padding: 4px 0;
+}
+
+main.saison div.tableau tr:nth-child(5) td {
+    text-align: left;
+    padding-top: 10px;
+}
+
+main.saison div.tableau tr:nth-child(6) td {
+    text-align: left;
+    font-size: 12px;
+    padding-top: 2px;
+}
+
+main.saison article.col-droite {
+    flex: 1;
+    min-width: 0;
+}
+
+main.saison div.description-border {
+    border: solid 2px #113f83;
+    padding: 1.25em 1.4em;
+    margin-bottom: 1.1em;
+}
+
+main.saison div.description-border h2 {
+    margin: 0 0 12px 0;
+    font-size: 24px;
+}
+
+main.saison div.description-border p {
+    margin: 0 0 0.9em 0;
+}
+
+main.saison div.description-border p:last-child {
+    margin-bottom: 0;
+}
+
+main.saison div.info-reste blockquote {
+    background-color: #113f83;
+    color: #dddbff;
+    margin: 0 0 20px 0;
+    padding: 14px 18px;
+    text-align: center;
+    font-size: 14px;
+}
+
+main.saison div.info-reste h2 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+main.saison div.info-reste ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 12px 0;
+}
+
+main.saison div.info-reste li {
+    background-color: white;
+    color: black;
+    border: solid 1px #6B0000;
+    padding: 5px 12px;
+    margin: 0 8px 8px 0;
+    font-size: 13px;
+}
+
+main.saison iframe {
+    display: block;
+    border-width: 0;
+}
+
+main.saison ul.extraits {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 0.9em;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+main.saison ul.extraits li {
+    min-width: 0;
+}
+
+main.saison ul.extraits figure {
+    margin: 0;
+}
+
+main.saison ul.extraits iframe {
+    width: 100%;
+    height: 145px;
+}
+
+main.saison ul.extraits figcaption {
+    margin-top: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+main.saison div.galerie {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 0.9em;
+}
+
+main.saison div.galerie img {
+    display: block;
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border: solid 1px #113f83;
+}
+
+main.saison article.realisation {
+    border: solid 2px #113f83;
+    padding: 14px 18px;
+    margin-bottom: 1.1em;
+}
+
+main.saison article.realisation h2 {
+    margin: 0 0 6px 0;
+    font-size: 20px;
+}
+
+main.saison article.realisation p {
+    margin: 0;
+}
+
+main.saison article.casting ul {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-gap: 0.75em;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+main.saison article.casting li {
+    min-width: 0;
+    border: solid 2px #113f83;
+}
+
+main.saison article.casting figure {
+    margin: 0;
+}
+
+main.saison article.casting img {
+    display: block;
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+main.saison article.casting figcaption {
+    padding: 8px 10px;
+    font-size: 13px;
+    line-height: 1.35;
+}
+
+main.saison div.episodes details {
+    border: solid 2px #113f83;
+    margin-bottom: 0.6em;
+}
+
+main.saison div.episodes details:last-child {
+    margin-bottom: 0;
+}
+
+main.saison div.episodes summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    cursor: pointer;
+    padding: 12px 16px;
+}
+
+main.saison div.episodes summary::after {
+    content: "+";
+    color: #6B0000;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+main.saison div.episodes details[open] summary::after {
+    content: "-";
+    font-size: 22px;
+    font-weight: bold;   
+}
+
+main.saison span.entete-episode strong {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+main.saison span.entete-episode span {
+    font-size: 13px;
+}
+
+main.saison div.episode-contenu {
+    display: flex;
+    align-items: center;
+    padding: 6px 16px 16px 16px;
+}
+
+main.saison div.episode-contenu img {
+    width: 170px;
+    height: 96px;
+    object-fit: cover;
+    flex-shrink: 0;
+    margin-right: 18px;
+    border: solid 1px #113f83;
+}
+
+main.saison div.episode-contenu p {
+    flex: 1;
+    margin: 0 18px 0 0;
+}
+
+main.saison div.avis article {
+    border: solid 2px #113f83;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+}
+
+main.saison div.avis article p {
+    margin: 0 0 6px 0;
+}
+
+main.saison div.avis article p:last-child {
+    margin-bottom: 0;
+}
+
+main.saison div.avis article p:first-child span {
+    font-size: 12px;
+    margin-left: 6px;
+}
 /* =====================================================================
    5. CRITIQUES ET AVIS (Avis_et_critiques.html) :
    ===================================================================== */
