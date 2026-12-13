@@ -190,15 +190,33 @@ footer a:hover {
    2. ACCUEIL (index.html) :
    ===================================================================== */
 
-div.start figure {
+div.start .carrousel {
     float: right;
+    position: relative;
+    width: 280px;
     margin: 0 0 1em 2em;
 }
 
+div.start figure {
+    margin: 0;
+}
+
+div.start figure:not(:first-child) {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
 div.start figure img {
-    max-width: 280px;
+    width: 280px;
     height: auto;
     display: block;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+div.start figure img.active {
+    opacity: 1;
 }
 
 div.start blockquote {
