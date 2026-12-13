@@ -648,7 +648,7 @@ main section.explorer-le-site article:hover {
     gap: 2px;
 }
 
-/* TABLEAU */
+/* Tableau */
 .tableau_saisons{
     border-collapse: collapse;
     border: solid 2px #113f83;
@@ -672,6 +672,36 @@ main section.explorer-le-site article:hover {
     color: black;
 }
 
+/*Liens saisons et animations*/
+.liste_liste_saisons div{
+    position: relative;
+    overflow: hidden;
+}
+
+.lien_saison{
+    color: inherit;
+    text-decoration: none;
+}
+
+.liste_liste_saisons .resume_saison{
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 1em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    text-align: center;
+    color: aliceblue;
+    background-color: rgba(17, 63, 131, 0.95);
+    transform: translateY(100%);
+    transition: transform 0.4s ease;
+}
+
+.liste_liste_saisons div:hover .resume_saison{
+    transform: translateY(0);
+}
 
 /* =====================================================================
    4. DÉTAIL D'UNE SAISON (saison/saisonUn.html)
