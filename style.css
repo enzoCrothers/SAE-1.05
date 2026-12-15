@@ -1318,7 +1318,11 @@ main section.avis article p:last-child {
 /* =====================================================================
     1. PARTIE COMMUNE (toutes les pages)
     ===================================================================== */
-
+    @media screen and (max-width: 428px) {
+        main {
+            padding: 5%;
+        }
+    }
 /* =====================================================================
    2. ACCUEIL (index.html) :
    ===================================================================== */
@@ -1331,6 +1335,23 @@ main section.avis article p:last-child {
    4. DÉTAIL D'UNE SAISON (saison/saisonUn.html)
    ===================================================================== */
 
+    @media screen and (max-width: 428px) {
+        main.saison div.entete-saison a {
+            font-size: 10px;
+        }
+        main.saison div.entete-saison h1{
+            font-size: 1.5em;
+        }
+        main.saison div.entete-saison {
+            gap: 10px;
+        }
+        main.saison section.description {
+            flex-wrap: wrap;
+        }
+        .description-border {
+            margin-top: 1em;
+        }
+    }
 /* =====================================================================
    5. CRITIQUES ET AVIS (Avis_et_critiques.html) :
    ===================================================================== */
