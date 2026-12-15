@@ -1298,14 +1298,14 @@ main section.avis article p:last-child {
     font-size: 14px;
 }
 
+
+/* =====================================================================
+   II) VERSION MOBILE
+   ===================================================================== */
+   
 @media screen and (max-width: 780px) {
     main section.presse,
     main section.spectateurs {
         grid-template-columns: 1fr;
     }
 }
-
-
-/* =====================================================================
-   II) VERSION MOBILE
-   ===================================================================== */
