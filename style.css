@@ -1303,7 +1303,7 @@ main section.avis article p:last-child {
    II) VERSION MOBILE
    ===================================================================== */
    
-@media screen and (max-width: 780px) {
+@media screen and (max-width: 428px) {
     main section.presse,
     main section.spectateurs {
         grid-template-columns: 1fr;
